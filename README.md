@@ -129,6 +129,5 @@ Current regression covers:
 | Debug | 250000 | 5 | 10000 | 50000 | 681954 | 1200 | 2000 | 2400 | 18500 |
 | Release | 250000 | 5 | 10000 | 50000 | 6823340 | 100 | 200 | 300 | 600 |
 
-## Resume Bullet
-
-Built a deterministic exchange-replay execution core in C++ with protocol-gap handling, expanded pre-trade risk controls, append-only journal recovery, and reproducible warmup-aware latency benchmarks (p50/p99/p99.9, variance).
+## Support
+For questions, issues, or contributions, please open an issue or submit a pull request on GitHub.
