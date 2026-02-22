@@ -1,0 +1,14 @@
+{
+  "events_total": 250000,
+  "runs": 5,
+  "warmup_events": 10000,
+  "measured_events": 50000,
+  "throughput_eps": 681954,
+  "p50_ns": 1200,
+  "p95_ns": 2000,
+  "p99_ns": 2400,
+  "p999_ns": 18500,
+  "run_to_run_variance": 8.83426e+08,
+  "state_hash_last_iter": 10473572386864919714,
+  "build_type": "Debug"
+}

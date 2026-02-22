@@ -1,0 +1,14 @@
+{
+  "events_total": 250000,
+  "runs": 5,
+  "warmup_events": 10000,
+  "measured_events": 50000,
+  "throughput_eps": 6.82334e+06,
+  "p50_ns": 100,
+  "p95_ns": 200,
+  "p99_ns": 300,
+  "p999_ns": 600,
+  "run_to_run_variance": 2.09477e+12,
+  "state_hash_last_iter": 10473572386864919714,
+  "build_type": "Release"
+}

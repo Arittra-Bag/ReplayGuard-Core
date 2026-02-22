@@ -1,0 +1,26 @@
+# Build outputs
+build/
+build-*/
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+*.log
+
+# IDE/local machine state
+.vs/
+CMakeUserPresets.json
+
+# Fuzz/test temp files
+fuzz_tmp_*.json
+fuzz_tmp_*.csv
+test_recovery*.jnl
+
+# Runtime/generated artifacts
+artifacts/*
+!artifacts/bench_release.json
+!artifacts/bench.json
+
+# Generated synthetic datasets
+data/generated_*.csv

@@ -1,0 +1,13 @@
+{
+  "max_order_qty": 500,
+  "max_order_notional": 5000000,
+  "max_position_per_symbol": 2000,
+  "max_msg_rate_per_sec": 200000,
+  "max_live_orders": 500000,
+  "max_order_to_trade_ratio": 200.0,
+  "fat_finger_bps": 800,
+  "order_pool_capacity": 2000000,
+  "kill_on_any_risk_breach": true,
+  "replay_seed": 42,
+  "symbol": "BTCUSD"
+}

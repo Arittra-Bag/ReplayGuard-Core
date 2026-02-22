@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320">
+  <rect width="980" height="320" fill="#f7f7f7"/>
+  <style>
+    .box { fill: #fff; stroke: #222; stroke-width: 2; }
+    .txt { font-family: Consolas, monospace; font-size: 16px; fill: #111; }
+    .ttl { font-size: 22px; font-weight: bold; }
+    .cmd { font-size: 13px; }
+    .arr { stroke: #111; stroke-width: 2; marker-end: url(#m); }
+  </style>
+  <defs>
+    <marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <text x="28" y="34" class="txt ttl">ReplayGuard Core Architecture</text>
+
+  <rect x="30" y="100" width="150" height="68" class="box"/>
+  <text x="58" y="139" class="txt">CSV Parser</text>
+
+  <rect x="220" y="100" width="180" height="68" class="box"/>
+  <text x="244" y="128" class="txt">Risk Gate</text>
+  <text x="244" y="151" class="txt">Kill Switch</text>
+
+  <rect x="440" y="100" width="170" height="68" class="box"/>
+  <text x="468" y="128" class="txt">Matcher</text>
+  <text x="468" y="151" class="txt">Price-Time</text>
+
+  <rect x="650" y="68" width="160" height="60" class="box"/>
+  <text x="672" y="103" class="txt">Invariants</text>
+
+  <rect x="650" y="154" width="160" height="60" class="box"/>
+  <text x="690" y="189" class="txt">Hasher</text>
+
+  <rect x="830" y="64" width="140" height="176" class="box"/>
+  <text x="862" y="90" class="txt">CLI</text>
+  <text x="842" y="112" class="txt cmd">replayguard_core</text>
+  <text x="842" y="136" class="txt cmd">run bench verify</text>
+  <text x="842" y="158" class="txt cmd">generate</text>
+  <text x="842" y="180" class="txt cmd">protocol-sim</text>
+  <text x="842" y="202" class="txt cmd">recover</text>
+
+  <line x1="180" y1="134" x2="220" y2="134" class="arr"/>
+  <line x1="400" y1="134" x2="440" y2="134" class="arr"/>
+  <line x1="610" y1="134" x2="650" y2="98" class="arr"/>
+  <line x1="610" y1="134" x2="650" y2="184" class="arr"/>
+  <line x1="810" y1="98" x2="830" y2="130" class="arr"/>
+  <line x1="810" y1="184" x2="830" y2="156" class="arr"/>
+</svg>
